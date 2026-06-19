@@ -1,34 +1,43 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 200">
-  <!-- Body / suit -->
-  <rect x="33" y="90" width="54" height="72" rx="6" fill="#2a2a3a"/>
-  <!-- Head -->
-  <ellipse cx="60" cy="66" rx="25" ry="27" fill="#e8b070"/>
-  <!-- Hair -->
-  <ellipse cx="60" cy="42" rx="25" ry="12" fill="#1a1a1a"/>
-  <!-- Eyes -->
-  <ellipse cx="51" cy="63" rx="5" ry="6" fill="white"/>
-  <ellipse cx="69" cy="63" rx="5" ry="6" fill="white"/>
-  <circle cx="52" cy="64" r="3" fill="#1a1a4a"/>
-  <circle cx="70" cy="64" r="3" fill="#1a1a4a"/>
-  <!-- Serious mouth -->
-  <line x1="53" y1="78" x2="67" y2="78" stroke="#7a3a10" stroke-width="2"/>
-  <!-- Shirt + tie -->
-  <rect x="50" y="90" width="20" height="30" fill="white"/>
-  <polygon points="60,93 56,118 60,122 64,118" fill="#1a4a8a"/>
-  <!-- Lapels -->
-  <polygon points="50,90 43,105 50,100" fill="#1a1a2a"/>
-  <polygon points="70,90 77,105 70,100" fill="#1a1a2a"/>
-  <!-- Arms -->
-  <rect x="13" y="90" width="22" height="12" rx="6" fill="#2a2a3a"/>
-  <rect x="85" y="90" width="22" height="12" rx="6" fill="#2a2a3a"/>
-  <!-- Briefcase -->
-  <rect x="83" y="112" width="26" height="20" rx="3" fill="#8a6a30"/>
-  <rect x="91" y="108" width="10" height="6" rx="2" fill="none" stroke="#8a6a30" stroke-width="2"/>
-  <line x1="83" y1="122" x2="109" y2="122" stroke="#5a4010" stroke-width="1.5"/>
-  <!-- Legs -->
-  <rect x="36" y="158" width="19" height="34" rx="5" fill="#1a1a2a"/>
-  <rect x="65" y="158" width="19" height="34" rx="5" fill="#1a1a2a"/>
-  <!-- Shoes -->
-  <ellipse cx="45" cy="192" rx="13" ry="7" fill="#0a0a0a"/>
-  <ellipse cx="74" cy="192" rx="13" ry="7" fill="#0a0a0a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 200">
+  <defs>
+    <linearGradient id="legalSuit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#363648"/>
+      <stop offset="1" stop-color="#22222f"/>
+    </linearGradient>
+    <radialGradient id="legalSkin" cx="0.4" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#f4c48c"/>
+      <stop offset="1" stop-color="#dca564"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#1c1c26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="60" cy="190" rx="34" ry="8" fill="#00000026" stroke="none"/>
+    <rect x="40" y="150" width="17" height="38" rx="7" fill="#1c1c28"/>
+    <rect x="63" y="150" width="17" height="38" rx="7" fill="#1c1c28"/>
+    <ellipse cx="46" cy="189" rx="12" ry="6.5" fill="#0c0c10"/>
+    <ellipse cx="74" cy="189" rx="12" ry="6.5" fill="#0c0c10"/>
+    <rect x="84" y="92" width="20" height="44" rx="10" fill="url(#legalSuit)"/>
+    <circle cx="94" cy="138" r="7" fill="url(#legalSkin)"/>
+    <rect x="80" y="140" width="30" height="22" rx="3" fill="#8a6a32"/>
+    <rect x="90" y="135" width="10" height="7" rx="2.5" fill="none" stroke="#5a4014" stroke-width="2.2"/>
+    <line x1="80" y1="151" x2="110" y2="151" stroke="#5a4014" stroke-width="1.6"/>
+    <rect x="16" y="92" width="20" height="46" rx="10" fill="url(#legalSuit)"/>
+    <circle cx="26" cy="140" r="7.5" fill="url(#legalSkin)"/>
+    <path d="M33 92 Q60 84 87 92 L89 156 Q60 164 31 156 Z" fill="url(#legalSuit)"/>
+    <path d="M49 90 L60 100 L71 90 L70 122 Q60 128 50 122 Z" fill="#f6f6f2"/>
+    <polygon points="49,90 60,100 52,108" fill="#2a2a38"/>
+    <polygon points="71,90 60,100 68,108" fill="#2a2a38"/>
+    <polygon points="60,100 55,124 60,130 65,124" fill="#21508f"/>
+    <rect x="53" y="80" width="14" height="13" rx="5" fill="#dca564"/>
+    <ellipse cx="60" cy="61" rx="26" ry="27" fill="url(#legalSkin)"/>
+    <circle cx="34" cy="63" r="5.5" fill="#dca564"/>
+    <circle cx="86" cy="63" r="5.5" fill="#dca564"/>
+    <path d="M34 56 Q31 30 60 30 Q89 30 86 56 Q80 40 60 40 Q40 40 34 56 Z" fill="#171720"/>
+    <circle cx="51" cy="61" r="3" fill="#1a1a2e" stroke="none"/>
+    <circle cx="69" cy="61" r="3" fill="#1a1a2e" stroke="none"/>
+    <circle cx="52" cy="60" r="0.9" fill="#ffffff" stroke="none"/>
+    <circle cx="70" cy="60" r="0.9" fill="#ffffff" stroke="none"/>
+    <path d="M44 52 L57 55" fill="none" stroke="#171720" stroke-width="2.4"/>
+    <path d="M76 52 L63 55" fill="none" stroke="#171720" stroke-width="2.4"/>
+    <path d="M52 75 L68 75" fill="none" stroke="#7a3a18" stroke-width="2.4"/>
+  </g>
 </svg>

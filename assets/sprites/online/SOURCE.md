@@ -1,55 +1,27 @@
-Online sprite sources used in this folder:
+# Sprite & art asset sources
 
-- Provider: DiceBear Avatars API
-- Website: https://www.dicebear.com/
-- API base: https://api.dicebear.com/
-- License: Open-source project (styles are open-source; generated avatars are intended for free use)
+## Character / portrait sprites (opening scene)
+The following are **original hand-authored SVGs** created for this project.
+They are not derived from any third-party artwork and are safe to ship under
+the project's own license:
 
-Generated files and URLs:
+- `professor_elmwood_online.svg`  — Professor Elmwood (front-facing portrait)
+- `legal_counsel_online.svg`      — Legal Counsel (front-facing portrait)
+- `political_creature_online.svg` — Political "creature" mascot
+- `player_campaigner.svg`         — Player campaigner
 
-- player_campaigner.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=Campaigner
+These were redrawn cleaner (outlines, soft shading, grounding shadow) and are
+imported at `svg/scale` ≥ 5 so they stay crisp when scaled up in the UI.
 
-- professor_elmwood_online.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=ProfessorElmwood
+## Map / tile sprites
+`map/*.svg` and `tiles/*.svg` originated from the DiceBear project
+(https://www.dicebear.com) "shapes"/"pixel-art" styles, which are CC0 1.0
+(public domain). CC0 assets are free to use, modify, and ship.
+Note: the in-game town and overworld are drawn **procedurally** in
+`scripts/town_map_art.gd` and `scripts/character_avatar.gd`; these SVG tiles
+are kept for reference / fallback only.
 
-- legal_counsel_online.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=LegalCounsel
-
-- political_creature_online.svg
-  - https://api.dicebear.com/9.x/bottts-neutral/svg?seed=PoliticalCreature
-
-Map tile set (cohesive source: DiceBear shapes style):
-
-- map/town_square_landmark.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=TownSquareLandmark
-
-- map/neighborhood_block.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=NeighborhoodBlock
-
-- map/print_shop_block.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=PrintShopBlock
-
-- map/campaign_hq_block.svg
-  - https://api.dicebear.com/9.x/pixel-art/svg?seed=CampaignHQBlock
-
-- map/district_marker_a.svg
-  - https://api.dicebear.com/9.x/bottts-neutral/svg?seed=DistrictMarkerA
-
-- map/district_marker_b.svg
-  - https://api.dicebear.com/9.x/bottts-neutral/svg?seed=DistrictMarkerB
-
-- tiles/grass_tile.svg
-  - https://api.dicebear.com/9.x/shapes/svg?seed=TownGrassTile
-
-- tiles/road_tile.svg
-  - https://api.dicebear.com/9.x/shapes/svg?seed=TownRoadTile
-
-- tiles/residential_tile.svg
-  - https://api.dicebear.com/9.x/shapes/svg?seed=TownBlockResidential
-
-- tiles/commercial_tile.svg
-  - https://api.dicebear.com/9.x/shapes/svg?seed=TownBlockCommercial
-
-- tiles/civic_tile.svg
-  - https://api.dicebear.com/9.x/shapes/svg?seed=TownBlockCivic
+## Fonts (assets/fonts/)
+- `Nunito.ttf`  — body/UI text. SIL Open Font License 1.1. See `OFL-Nunito.txt`.
+- `Fredoka.ttf` — display/title/buttons. SIL Open Font License 1.1. See `OFL-Fredoka.txt`.
+OFL fonts are free for commercial use and bundling with applications.

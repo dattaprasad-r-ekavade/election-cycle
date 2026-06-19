@@ -87,7 +87,7 @@ func show_check(skill_name: String, difficulty: int, description: String, contex
 	}
 
 	if TutorialSystem.should_show_tip("first_skill_check"):
-		current_check_data.description += "\n\n[color=yellow]Tutorial:[/color] Total = skill + dice + modifiers. Meet or beat the difficulty to succeed."
+		current_check_data.description += "\n\nTutorial: Total = skill + dice + modifiers. Meet or beat the difficulty to succeed."
 		TutorialSystem.mark_tip_seen("first_skill_check")
 	
 	_populate_ui()

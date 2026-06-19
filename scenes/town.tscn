@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://scripts/town.gd" id="1_town"]
 [ext_resource type="Script" path="res://scripts/town_map_art.gd" id="2_art"]
 [ext_resource type="Script" path="res://scripts/world_player.gd" id="3_player"]
+[ext_resource type="Theme" uid="uid://chudfont0elec" path="res://themes/hud_font.tres" id="hud_theme"]
 
 [node name="Town" type="Node2D"]
 script = ExtResource("1_town")
@@ -27,6 +28,7 @@ position_smoothing_speed = 8.0
 [node name="UILayer" type="CanvasLayer" parent="."]
 
 [node name="TopBar" type="PanelContainer" parent="UILayer"]
+theme = ExtResource("hud_theme")
 anchors_preset = 10
 anchor_right = 1.0
 offset_left = 12.0
@@ -56,12 +58,16 @@ text = "SPE 3  KAP 3  INF 3  LEG 3  LOG 3"
 size_flags_horizontal = 3
 
 [node name="ObjectiveLabel" type="Label" parent="UILayer/TopBar/Margin/HBox"]
+custom_minimum_size = Vector2(430, 0)
+size_flags_horizontal = 0
 theme_override_font_sizes/font_size = 13
 theme_override_colors/font_color = Color(1, 0.93, 0.6, 1)
 text = "Objective"
 autowrap_mode = 2
+horizontal_alignment = 2
 
 [node name="ProximityHint" type="PanelContainer" parent="UILayer"]
+theme = ExtResource("hud_theme")
 anchor_left = 0.2
 anchor_right = 0.8
 anchor_top = 1.0
@@ -94,6 +100,7 @@ theme_override_font_sizes/font_size = 14
 text = "Interact"
 
 [node name="BottomPanel" type="PanelContainer" parent="UILayer"]
+theme = ExtResource("hud_theme")
 anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0

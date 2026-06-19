@@ -67,6 +67,14 @@ func _build_ui() -> void:
 	var panel := PanelContainer.new()
 	panel.position = Vector2(790, 84)
 	panel.size = Vector2(460, 540)
+	var panel_sb := StyleBoxFlat.new()
+	panel_sb.bg_color = Color("222a3a")
+	panel_sb.set_border_width_all(3)
+	panel_sb.border_color = Color("3a4660")
+	panel_sb.set_corner_radius_all(10)
+	panel_sb.shadow_color = Color(0, 0, 0, 0.3)
+	panel_sb.shadow_size = 6
+	panel.add_theme_stylebox_override("panel", panel_sb)
 	add_child(panel)
 
 	var margin := MarginContainer.new()
@@ -93,6 +101,7 @@ func _build_ui() -> void:
 
 	info_body = RichTextLabel.new()
 	info_body.bbcode_enabled = true
+	info_body.add_theme_color_override("default_color", Color("dfe4ee"))
 	info_body.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	info_body.custom_minimum_size = Vector2(0, 320)
 	vbox.add_child(info_body)
@@ -164,8 +173,8 @@ func _refresh_stops() -> void:
 			btn.modulate = Color("f8d030")
 			btn.disabled = false
 		else:
-			btn.text = "🔒"
-			btn.modulate = Color(0.5, 0.5, 0.55)
+			btn.text = "%d" % idx
+			btn.modulate = Color(0.55, 0.55, 0.62)
 			btn.disabled = true
 	map_area.queue_redraw()
 

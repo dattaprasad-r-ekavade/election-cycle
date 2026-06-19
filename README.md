@@ -154,6 +154,8 @@ Main scene: `scenes/main_menu.tscn`
 | `tests/` | Headless validation and media capture |
 | `docs/media/` | README screenshots and GIF (generated) |
 | `assets/sprites/` | SVG art assets |
+| `assets/fonts/` | Fredoka + Nunito UI fonts |
+| `AGENTS.md` | Cloud agent / dev environment notes |
 
 ### Headless tests
 
