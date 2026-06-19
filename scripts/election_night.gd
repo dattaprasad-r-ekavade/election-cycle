@@ -44,13 +44,13 @@ func _build_ui() -> void:
 	# Candidates
 	var player_avatar := Node2D.new()
 	player_avatar.set_script(AVATAR_SCRIPT)
-	player_avatar.position = Vector2(310, 150)
+	player_avatar.position = Vector2(310, 92)
 	player_avatar.scale = Vector2(5.0, 5.0)
 	add_child(player_avatar)
 
 	var opponent_avatar := Node2D.new()
 	opponent_avatar.set_script(AVATAR_SCRIPT)
-	opponent_avatar.position = Vector2(860, 150)
+	opponent_avatar.position = Vector2(860, 92)
 	opponent_avatar.scale = Vector2(5.0, 5.0)
 	add_child(opponent_avatar)
 	opponent_avatar.set_palette({
@@ -68,6 +68,7 @@ func _build_ui() -> void:
 	var p_name := Label.new()
 	p_name.text = GameManager.player_name.to_upper()
 	p_name.add_theme_font_size_override("font_size", 18)
+	p_name.add_theme_color_override("font_color", Color("e8ecf4"))
 	p_name.position = Vector2(240, 320)
 	p_name.size = Vector2(280, 24)
 	p_name.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -76,6 +77,7 @@ func _build_ui() -> void:
 	var o_name := Label.new()
 	o_name.text = GameManager.opponent_name.to_upper()
 	o_name.add_theme_font_size_override("font_size", 18)
+	o_name.add_theme_color_override("font_color", Color("e8ecf4"))
 	o_name.position = Vector2(790, 320)
 	o_name.size = Vector2(280, 24)
 	o_name.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -95,6 +97,7 @@ func _build_ui() -> void:
 	player_pct_label = Label.new()
 	player_pct_label.position = Vector2(170, 392)
 	player_pct_label.add_theme_font_size_override("font_size", 15)
+	player_pct_label.add_theme_color_override("font_color", Color("e8ecf4"))
 	add_child(player_pct_label)
 
 	var o_back := ColorRect.new()
@@ -110,6 +113,7 @@ func _build_ui() -> void:
 	opponent_pct_label = Label.new()
 	opponent_pct_label.position = Vector2(690, 392)
 	opponent_pct_label.add_theme_font_size_override("font_size", 15)
+	opponent_pct_label.add_theme_color_override("font_color", Color("e8ecf4"))
 	add_child(opponent_pct_label)
 
 	# Banner (hidden until the count finishes)
@@ -124,6 +128,7 @@ func _build_ui() -> void:
 	# Details + buttons
 	detail_text = RichTextLabel.new()
 	detail_text.bbcode_enabled = true
+	detail_text.add_theme_color_override("default_color", Color("e8ecf4"))
 	detail_text.position = Vector2(170, 506)
 	detail_text.size = Vector2(620, 190)
 	detail_text.modulate.a = 0.0

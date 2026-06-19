@@ -1,0 +1,8 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://chudfont0elec"]
+
+[ext_resource type="FontFile" uid="uid://du7euw7mmkw6m" path="res://assets/fonts/Nunito.ttf" id="font_body"]
+[ext_resource type="FontFile" uid="uid://bvvayj4frbu46" path="res://assets/fonts/Fredoka.ttf" id="font_display"]
+
+[resource]
+default_font = ExtResource("font_body")
+Button/fonts/font = ExtResource("font_display")

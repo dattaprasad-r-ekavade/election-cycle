@@ -1,7 +1,19 @@
-[gd_scene load_steps=3 format=3 uid="uid://56xeb28that5"]
+[gd_scene load_steps=6 format=3 uid="uid://56xeb28that5"]
 
 [ext_resource type="Script" uid="uid://bl757hyor6pjl" path="res://scripts/main_menu.gd" id="1_main"]
 [ext_resource type="Theme" uid="uid://dv1bv25j0xp5x" path="res://themes/pokemon_theme.tres" id="2_theme"]
+[ext_resource type="FontFile" uid="uid://bvvayj4frbu46" path="res://assets/fonts/Fredoka.ttf" id="3_disp"]
+
+[sub_resource type="Gradient" id="bg_grad"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(0.11, 0.13, 0.3, 1, 0.2, 0.18, 0.42, 1)
+
+[sub_resource type="GradientTexture2D" id="bg_tex"]
+gradient = SubResource("bg_grad")
+width = 256
+height = 256
+fill_from = Vector2(0.2, 0)
+fill_to = Vector2(0.8, 1)
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -13,14 +25,16 @@ grow_vertical = 2
 theme = ExtResource("2_theme")
 script = ExtResource("1_main")
 
-[node name="Background" type="ColorRect" parent="."]
+[node name="Background" type="TextureRect" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.18, 0.22, 0.45, 1)
+texture = SubResource("bg_tex")
+expand_mode = 1
+stretch_mode = 6
 
 [node name="CenterContainer" type="CenterContainer" parent="."]
 layout_mode = 1
@@ -61,7 +75,8 @@ layout_mode = 2
 [node name="Title" type="Label" parent="CenterContainer/MainPanel/MarginContainer/VBoxContainer/TitlePanel/TitleMargin/TitleVBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.8, 0.2, 0.2, 1)
-theme_override_font_sizes/font_size = 42
+theme_override_fonts/font = ExtResource("3_disp")
+theme_override_font_sizes/font_size = 48
 text = "ELECTION CYCLE"
 horizontal_alignment = 1
 

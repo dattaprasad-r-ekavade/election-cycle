@@ -130,11 +130,11 @@ func _create_remix_ui() -> void:
 	remix_container.add_child(row)
 
 	var remix_defs := [
-		["theme", "🎲 TOWN", "Reroll the district theme and name (changes the map's look)"],
-		["crisis", "🎲 CRISIS", "Reroll the local crisis"],
-		["opponent", "🎲 RIVAL", "Reroll your opponent"],
-		["layout", "🎲 STREETS", "Reroll the town layout (same theme, new streets)"],
-		["params", "🎲 FATE", "Reroll the hidden election conditions. Risky. Mysterious. Fun."],
+		["theme", "TOWN", "Reroll the district theme and name (changes the map's look)"],
+		["crisis", "CRISIS", "Reroll the local crisis"],
+		["opponent", "RIVAL", "Reroll your opponent"],
+		["layout", "STREETS", "Reroll the town layout (same theme, new streets)"],
+		["params", "FATE", "Reroll the hidden election conditions. Risky. Mysterious. Fun."],
 	]
 	for def in remix_defs:
 		var btn := Button.new()
