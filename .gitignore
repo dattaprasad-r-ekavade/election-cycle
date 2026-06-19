@@ -43,5 +43,8 @@ desktop.ini
 *.temp
 *.log
 
+# README media capture intermediates (final PNG/GIF are committed)
+docs/media/gif_frames/
+
 # Backup files
 *.bak
